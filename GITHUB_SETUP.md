@@ -114,24 +114,24 @@ SSH түлхүүр нь хос файл байдаг:
 ## 8. Репозиторио Desktop руу clone хийх
 
 1. GitHub дээр өөрийн өгөгдсөн репозиторийг нээ. Багш форк өгсөн бол өөрийн форкоо нээ.
-2. Ногоон **Code** товч дээр дараад **SSH** табыг сонгоод хаягийг нь хуул. `git@github.com:iCode-Academy/vip-001.git` гэж харагдана. Багш өөр нэр өгсөн бол `iCode-Academy/vip-001`-ийг өөрийн сангийн нэрээр соль.
+2. Ногоон **Code** товч дээр дараад **SSH** табыг сонгоод хаягийг нь хуул. Starter сангийн хаяг `git@github.com:iCode-Academy/vip-fullstack-starter.git` байна. Хэрэв fork хийсэн бол өөрийн fork-оо нээж, `iCode-Academy` оронд өөрийн GitHub нэрийг бич: `git@github.com:YOUR-GITHUB-USERNAME/vip-fullstack-starter.git`.
 3. Terminal дээр дараах мөрүүдийг нэг нэгээр нь ажиллуул:
 
    ```bash
    cd ~/Desktop/student_exercises/vip_fullstack
-   git clone git@github.com:iCode-Academy/vip-001.git
-   cd vip-001
+   git clone git@github.com:iCode-Academy/vip-fullstack-starter.git
+   cd vip-fullstack-starter
    pwd
    git remote -v
    ls
    ```
 
-   - `pwd` нь `/Desktop/student_exercises/vip_fullstack/vip-001` гэж төгссөн байх ёстой.
-   - `git remote -v` нь `origin` гэсэн нэрээр `git@github.com:iCode-Academy/vip-001.git` хаягийг харуулна.
+   - `pwd` нь `/Desktop/student_exercises/vip_fullstack/vip-fullstack-starter` гэж төгссөн байх ёстой.
+   - `git remote -v` нь `origin` гэсэн нэрээр `git@github.com:iCode-Academy/vip-fullstack-starter.git` хаягийг харуулна.
    - `ls` нь репозиторийн файлуудыг жагсаана.
-4. `git clone` нь `fatal: destination path 'vip-001' already exists` гэвэл хавтас Desktop дээр аль хэдийн байна. Clone мөрийг алгасаад `cd vip-001` гэж бич.
-5. VS Code дээр **File → Open Folder** → `Desktop/student_exercises/vip_fullstack/vip-001`-ийг сонго.
-6. Одоо Даваа гарагийн хичээлд бэлэн. `vip-001` дотор салбараа үүсгэ:
+4. `git clone` нь `fatal: destination path 'vip-fullstack-starter' already exists` гэвэл хавтас Desktop дээр аль хэдийн байна. Clone мөрийг алгасаад `cd vip-fullstack-starter` гэж бич.
+5. VS Code дээр **File → Open Folder** → `Desktop/student_exercises/vip_fullstack/vip-fullstack-starter`-ийг сонго.
+6. Одоо Даваа гарагийн хичээлд бэлэн. `vip-fullstack-starter` дотор салбараа үүсгэ:
 
    ```bash
    git switch -c week-01-day-01
@@ -147,7 +147,7 @@ SSH түлхүүр нь хос файл байдаг:
 | `Host key verification failed` | `ssh -T git@github.com`-ийг дахин ажиллуулж, хурууны хээний асуултад `yes` гэж бич. |
 | `Repository not found` | Багшийн урилгыг зөвшөөрч, сангийн нэрний бичлэгийг шалгаад, хаягийг **Code → SSH** товчоос дахин хуул. |
 | Push хийх бүрд `Enter passphrase` асуудаг | Түлхүүр үүсгэхдээ нууц үг сонгосон байна. Асуухад бич (дэлгэц дээр харагдахгүй). |
-| `fatal: destination path already exists` | Хавтас Desktop дээр аль хэдийн байна. Дахин clone хийхгүйгээр `cd vip-001` гэж бич. |
+| `fatal: destination path already exists` | Хавтас Desktop дээр аль хэдийн байна. Дахин clone хийхгүйгээр `cd vip-fullstack-starter` гэж бич. |
 | `cat` хийсний дараа хуулах зүйл харагдахгүй | `cat ~/.ssh/id_ed25519.pub`-ийг дахин ажиллуулаад `ssh-ed25519`-ээр эхэлсэн нэг мөрийг бүтнээр нь сонго. |
 
 ## AI туслахаас алхам бүрээр тусламж авах

@@ -114,24 +114,24 @@ After you add the public key, Terminal can talk to GitHub without asking for you
 ## 8. Clone your repository to your Desktop
 
 1. On GitHub, open your assigned repository. If your teacher gave you a fork, open your fork.
-2. Select the green **Code** button, open the **SSH** tab and copy the address. It looks like `git@github.com:iCode-Academy/vip-001.git`. Replace `iCode-Academy/vip-001` with your own repository if your teacher gave you a different name.
+2. Select the green **Code** button, open the **SSH** tab and copy the address. For the starter it is `git@github.com:iCode-Academy/vip-fullstack-starter.git`. If you forked the repository, open your fork instead and replace `iCode-Academy` with your GitHub username: `git@github.com:YOUR-GITHUB-USERNAME/vip-fullstack-starter.git`.
 3. In Terminal, run these lines one at a time:
 
    ```bash
    cd ~/Desktop/student_exercises/vip_fullstack
-   git clone git@github.com:iCode-Academy/vip-001.git
-   cd vip-001
+   git clone git@github.com:iCode-Academy/vip-fullstack-starter.git
+   cd vip-fullstack-starter
    pwd
    git remote -v
    ls
    ```
 
-   - `pwd` should end in `/Desktop/student_exercises/vip_fullstack/vip-001`.
-   - `git remote -v` should show `origin` with `git@github.com:iCode-Academy/vip-001.git`.
+   - `pwd` should end in `/Desktop/student_exercises/vip_fullstack/vip-fullstack-starter`.
+   - `git remote -v` should show `origin` with `git@github.com:iCode-Academy/vip-fullstack-starter.git`.
    - `ls` shows your repository files.
-4. If `git clone` says `fatal: destination path 'vip-001' already exists`, the folder is already on your Desktop. Skip the clone line and just run `cd vip-001`.
-5. Open the folder in VS Code: **File → Open Folder** → choose `Desktop/student_exercises/vip_fullstack/vip-001`.
-6. You are ready for the Monday lesson. Create your branch inside `vip-001`:
+4. If `git clone` says `fatal: destination path 'vip-fullstack-starter' already exists`, the folder is already on your Desktop. Skip the clone line and just run `cd vip-fullstack-starter`.
+5. Open the folder in VS Code: **File → Open Folder** → choose `Desktop/student_exercises/vip_fullstack/vip-fullstack-starter`.
+6. You are ready for the Monday lesson. Create your branch inside `vip-fullstack-starter`:
 
    ```bash
    git switch -c week-01-day-01
@@ -147,7 +147,7 @@ After you add the public key, Terminal can talk to GitHub without asking for you
 | `Host key verification failed` | Run `ssh -T git@github.com` again and type `yes` at the fingerprint question. |
 | `Repository not found` | Accept the teacher’s invitation, check the spelling of the repository name, and confirm the SSH address from the **Code → SSH** button. |
 | `Enter passphrase` appears on every push | You chose a passphrase when creating the key; type it when asked (it stays invisible). |
-| `fatal: destination path already exists` | The folder is already on your Desktop. Run `cd vip-001` instead of cloning again. |
+| `fatal: destination path already exists` | The folder is already on your Desktop. Run `cd vip-fullstack-starter` instead of cloning again. |
 | Clipboard shows nothing after `cat` | Run `cat ~/.ssh/id_ed25519.pub` again and select the entire single line, starting with `ssh-ed25519`. |
 
 ## Ask an AI tutor to guide you
