@@ -8,7 +8,7 @@ Use this private repository for all 25 weeks. Keep interview notes, personal ans
 
 ## Week 1
 
-[Monday · Terminal](work/week-01/day-01/) — Create `commands.txt` in that folder. Explain pwd, ls, mkdir and cd with examples. Commit and push. Then add open, echo and cat examples and push a second commit. Open a pull request into `main` containing both commits and paste its URL in the lesson submission. Select **Check my work** after your teacher merges the PR.
+[Monday · Terminal](work/week-01/day-01/) — Create `commands.txt` in that folder. Explain pwd, ls, mkdir and cd with examples. Commit and push. Then add open, echo and cat examples and push a second commit. Open a pull request into `main` containing both commits and paste its URL in the lesson submission. Your teacher will review both commits and commands.txt in GitHub.
 
 ## Submit each day's work
 
