@@ -2,3 +2,6 @@ pwd
 ls
 mkdir
 cd
+afdfsg
+sfaf
+shine mor
