@@ -2,7 +2,7 @@
 
 [Монгол заавар](README.md)
 
-[Create a GitHub account and fork a repository](GITHUB_SETUP.en.md)
+[Create a GitHub account, add an SSH key and clone your repository to your Desktop](GITHUB_SETUP.en.md)
 
 Use this private repository for all 25 weeks. Keep interview notes, personal answers and credentials out of Git.
 
