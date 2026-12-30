@@ -1,0 +1,4 @@
+open notes
+done clone
+open log
+open notes
