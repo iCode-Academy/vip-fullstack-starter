@@ -1,0 +1,5 @@
+pwd
+pwd vip-fullstack-starter
+ls vip-fullstack-starter
+mkdir vip-fullstack-starter
+cd vip-fullstack-starter
